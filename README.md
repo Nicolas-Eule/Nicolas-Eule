@@ -1,6 +1,6 @@
 <!-- PROFILE README — Nicolas-Eule -->
 <h1 align="center">
-  Nicolás Garzón Acevedo
+  Nicolas Garzón Acevedo
 </h1>
 
 <p align="center">
